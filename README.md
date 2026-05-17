@@ -36,18 +36,20 @@ A hybrid recommendation engine that combines three complementary signals:
 
 ## 📐 Architecture Overview
 
+```
 ┌─────────────────────┐    ┌──────────────────────┐    ┌─────────────────────┐
 │   Olist Dataset     │───▶│  Python Pipeline     │───▶│     MySQL DB        │
 │  108K transactions  │    │  EDA · RFM · Models  │    │  recommendations    │
 │  92K customers      │    │  SVD · CB · Hybrid   │    │  segments · metrics │
 │  71 categories      │    └──────────────────────┘    └──────────┬──────────┘
 └─────────────────────┘                                            │
-┌──────────────▼──────────────┐
-│      Power BI Dashboard      │
-│  Segment Overview            │
-│  Revenue Opportunity         │
-│  Model Performance           │
-└─────────────────────────────┘
+                                                    ┌──────────────▼──────────────┐
+                                                    │      Power BI Dashboard      │
+                                                    │  Segment Overview            │
+                                                    │  Revenue Opportunity         │
+                                                    │  Model Performance           │
+                                                    └─────────────────────────────┘
+```
 
 ---
 
@@ -162,6 +164,7 @@ A hybrid recommendation engine that combines three complementary signals:
 
 ## 📁 Repository Structure
 
+```
 next-best-offer/
 │
 ├── notebooks/
@@ -180,7 +183,7 @@ next-best-offer/
 ├── .gitignore
 ├── requirements.txt
 └── README_ES.md
-
+```
 ---
 
 ## 📊 Dataset
@@ -207,7 +210,7 @@ This project is part of a connected analytics series built on the Olist dataset:
 
 [![GitHub](https://img.shields.io/badge/GitHub-AndyNavarro77-black?logo=github)](https://github.com/AndyNavarro77)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/andrés-navarro77/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?logo=netlify)](https://andres-navarro-portafolio.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?logo=netlify)](https://andres-navarro-portfolio.netlify.app)
 
 ---
 
