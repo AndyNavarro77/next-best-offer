@@ -36,6 +36,7 @@ Un motor de recomendación híbrido que combina tres señales complementarias:
 
 ## 📐 Arquitectura
 
+```
 ┌─────────────────────┐    ┌──────────────────────┐    ┌─────────────────────┐
 │   Dataset Olist     │───▶│  Pipeline Python     │───▶│     MySQL DB        │
 │  108K transacciones │    │  EDA · RFM · Modelos │    │  recomendaciones    │
@@ -48,7 +49,7 @@ Un motor de recomendación híbrido que combina tres señales complementarias:
 │  Oportunidad de Revenue      │
 │  Performance del Modelo      │
 └─────────────────────────────┘
-
+```
 ---
 
 ## 🔄 Pipeline — Paso a Paso
@@ -162,6 +163,7 @@ Un motor de recomendación híbrido que combina tres señales complementarias:
 
 ## 📁 Estructura del Repositorio
 
+```
 next-best-offer/
 │
 ├── notebooks/
@@ -180,7 +182,7 @@ next-best-offer/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## 📊 Dataset
@@ -207,7 +209,7 @@ Este proyecto forma parte de una serie de análisis conectados construidos sobre
 
 [![GitHub](https://img.shields.io/badge/GitHub-AndyNavarro77-black?logo=github)](https://github.com/AndyNavarro77)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-blue?logo=linkedin)](https://www.linkedin.com/in/andrés-navarro77/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visitar-orange?logo=netlify)](https://andres-navarro-portafolio.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visitar-orange?logo=netlify)](https://andres-navarro-portfolio.netlify.app)
 
 ---
 
