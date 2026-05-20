@@ -5,7 +5,6 @@
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikitlearn)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-orange?logo=mysql)
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
 ---
@@ -66,7 +65,6 @@ A hybrid recommendation engine that combines three complementary signals:
 | 7 | Weighted Hybrid ensemble (CF-first approach) | Python · numpy | 88.1% Precision@3 · robust across all segments |
 | 8 | Evaluation: Precision@K, Lift, CF agreement rate | Python · pandas | Honest model validation |
 | 9 | Business impact projection by segment | Python · pandas | $1.6M incremental annual revenue |
-| 10 | Executive dashboard | Power BI · DAX | Decision-ready insights for marketing teams |
 
 ---
 
@@ -158,7 +156,6 @@ A hybrid recommendation engine that combines three complementary signals:
 | Business Rules | Python · pandas | Segment-specific recommendation strategy |
 | Database | MySQL · SQLAlchemy | Structured storage · production-ready data model |
 | Visualization | matplotlib · seaborn | Analysis charts · model evaluation |
-| Dashboard | Power BI · DAX | Executive reporting · marketing insights |
 
 ---
 
@@ -174,8 +171,6 @@ next-best-offer/
 │   └── 04_hybrid_engine_and_evaluation.ipynb  # Hybrid engine · business impact
 ├── scripts/
 │   └── load_to_mysql.py                        # ETL: recommendations → MySQL
-├── dashboard/
-│   └── nbo_dashboard.pbix                      # Power BI dashboard
 ├── data/
 │   └── processed/                              # Intermediate artifacts (not tracked)
 ├── img/                                        # Visualization exports

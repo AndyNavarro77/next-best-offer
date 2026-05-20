@@ -5,7 +5,6 @@
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikitlearn)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-orange?logo=mysql)
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
 ![Status](https://img.shields.io/badge/Estado-Completo-brightgreen)
 
 ---
@@ -65,7 +64,6 @@ Un motor de recomendación híbrido que combina tres señales complementarias:
 | 7 | Ensemble Híbrido ponderado (CF-first approach) | Python · numpy | Precision@3: 88,1% · robusto en todos los segmentos |
 | 8 | Evaluación: Precision@K, Lift, CF agreement rate | Python · pandas | Validación honesta del modelo |
 | 9 | Proyección de impacto de negocio por segmento | Python · pandas | $1,6M de revenue incremental anual |
-| 10 | Dashboard ejecutivo | Power BI · DAX | Insights listos para equipos de marketing |
 
 ---
 
@@ -157,7 +155,6 @@ Un motor de recomendación híbrido que combina tres señales complementarias:
 | Reglas de Negocio | Python · pandas | Estrategia de recomendación por segmento |
 | Base de Datos | MySQL · SQLAlchemy | Almacenamiento estructurado · modelo de datos production-ready |
 | Visualización | matplotlib · seaborn | Gráficos de análisis · evaluación del modelo |
-| Dashboard | Power BI · DAX | Reporting ejecutivo · insights para marketing |
 
 ---
 
@@ -173,8 +170,6 @@ next-best-offer/
 │   └── 04_hybrid_engine_and_evaluation.ipynb  # Motor híbrido · impacto de negocio
 ├── scripts/
 │   └── load_to_mysql.py                        # ETL: recomendaciones → MySQL
-├── dashboard/
-│   └── nbo_dashboard.pbix                      # Dashboard Power BI
 ├── data/
 │   └── processed/                              # Artefactos intermedios (no trackeados)
 ├── img/                                        # Exportaciones de visualizaciones
